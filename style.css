@@ -1,0 +1,206 @@
+ /* .parent{
+    display: flex;
+    background-color: bisque;
+    justify-content: space-between;
+
+
+}
+.logo {
+    display: inline;
+}
+
+.nav-bar{
+    width: 500px;
+    background-color: rgb(176, 176, 211);
+    display: flex;
+    justify-content: space-evenly;
+}  */
+
+
+.parent-container{
+    width: 1500px;
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(183, 178, 178);
+    height: 50px;
+    background:linear-gradient(to right, rgb(180, 172, 172), rgb(112, 112, 181));
+   
+}
+
+.nav-bar{
+    width: 300px;
+    display: flex;
+    justify-content: flex-end;
+    justify-content: space-evenly;
+    margin-top: 20px;    
+}
+.text h3{
+    height: 20px;
+}
+.logo{
+    margin-left: 20px;
+    margin-top: 8px;
+}
+
+.text{
+    width: 1200px;
+    display: flex;
+    justify-content:left;
+    color: rgb(23, 23, 115);
+
+}
+
+
+
+a{
+    color: rgb(244, 235, 235);
+}
+
+a:hover{
+    color: blue;
+    
+}
+
+
+
+
+body{
+   
+    background: linear-gradient( to left, rgb(215, 212, 212), rgb(224, 181, 188));
+   font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.hero{
+     text-align: center; 
+     padding: 50px 20px ;  
+     background-color: rgb(240, 235, 228);
+}
+
+.hero button{
+    background:linear-gradient(to right, rgb(161, 161, 161),white);
+    padding: 10px;
+    border: none;
+    border-radius: 20px;
+    
+}
+.hero button:hover{
+    color: rgb(42, 42, 225);
+    transform: scale(1.05);
+}
+
+
+
+
+
+.features{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px;
+}
+
+.features-card{
+    background-color: #e7dbdb;
+    padding: 30px;
+    border: 1px solid ;
+    border-radius: 10px;
+    width: 200px;
+}
+
+.features-card:hover{
+    transform: scale(1.05);
+}
+
+.pricing{
+    text-align: center;
+    padding: 40px;
+    background-color: #ebe8e8 ;
+
+}
+
+.pricing-box{
+    background-color: rgb(209, 208, 208);
+        
+}
+
+.pricing-container{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+
+
+}
+
+.pricing-box button:hover{
+    transform: scale(1.05);
+    color: brown;
+}
+
+.pricing-box button{
+    padding: 9px;
+    border:none;
+    border-radius: 20%;
+    background: linear-gradient(to right, rgb(228, 163, 163),white);
+    color: rgb(25, 52, 141);
+}
+.pricing-box{
+    padding: 20px;
+
+}
+
+ h1,h2{
+    background: linear-gradient(to right,rgb(86, 82, 228), rgb(169, 70, 70 ));
+    -webkit-background-clip: text ;
+    -webkit-text-fill-color:transparent ;
+ }
+ h3{
+   background: linear-gradient(to right,rgb(62, 56, 222), rgb(227, 12, 12)); 
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.pricing-box:hover{
+    transform: scale(1.05);
+}
+
+.review{
+    text-align: center;
+    background-color: #f4f4f4;
+    padding: 40px;
+}
+
+.review-box{
+    background-color: rgb(241, 234, 224);
+    padding: 20px;
+    margin: 20px;
+    border-radius: 20px;
+    font-size: 17px;
+}
+
+.contact{
+    background-color:rgb(232, 204, 204);
+    text-align: center;
+    padding: 20px;
+}
+
+
+    
+.contact button:hover{
+    transform: scale(1.05);
+    color: black;
+}
+.contact button{
+    padding: 10px;
+    border: none;
+    border-radius: 30px;
+    background:linear-gradient(to right,rgb(183, 88, 88),white);
+    color: rgb(27, 27, 133);
+}
+
+footer{
+    background: linear-gradient(to right,rgb(183, 88, 88),white);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
